@@ -6,12 +6,12 @@
 	"homepage": "https://dragonball-api.com/",
 	"keywords": ["n8n-community-node-package", "dragonball", "dragonball-api"],
 	"author": {
-		"name": "",
-		"email": ""
+		"name": "Thales Vargas",
+		"email": "dev.thales.vargas@gmail.com"
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/<your-org>/n8n-nodes-dragonball-api.git"
+		"url": "https://github.com/ThalesTayson/n8n-nodes-dragonballApi"
 	},
 	"scripts": {
 		"build": "n8n-node build",

@@ -112,19 +112,22 @@ export class DragonballApi implements INodeType {
 				default: 1,
 				description: 'Page number to retrieve',
 			},
-			{
-				displayName: 'Limit',
-				name: 'limit',
-				type: 'number',
-				displayOptions: {
-					show: {
-						resource: ['character', 'planet'],
-						operation: ['getMany'],
+				{
+					displayName: 'Limit',
+					name: 'limit',
+					type: 'number',
+					typeOptions: {
+						minValue: 1,
 					},
+					displayOptions: {
+						show: {
+							resource: ['character', 'planet'],
+							operation: ['getMany'],
+						},
+					},
+					default: 50,
+					description: 'Max number of results to return',
 				},
-				default: 10,
-				description: 'How many records to return per page',
-			},
 			{
 				displayName: 'Name',
 				name: 'name',
